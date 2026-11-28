@@ -12,13 +12,13 @@ The front-end converter uses a diode bridge rectifier followed by a Boost PFC co
 
 The main objectives are:
 
-Regulate the intermediate DC-link voltage to 400 V.
+a. Regulate the intermediate DC-link voltage to 400 V.
 
-Improve the input power factor.
+b. Improve the input power factor.
 
-Reduce input current harmonic distortion.
+c. Reduce input current harmonic distortion.
 
-Maintain a stable DC-link voltage for the downstream DAB converter.
+d. Maintain a stable DC-link voltage for the downstream DAB converter.
 
 2. Dual Active Bridge DC-DC Converter
 
@@ -28,11 +28,11 @@ The converter consists of two active full bridges connected through a high-frequ
 
 Its main functions are:
 
-Provide galvanic isolation.
+a. Provide galvanic isolation.
 
-Step down the DC voltage from 400 V to 48 V.
+b. Step down the DC voltage from 400 V to 48 V.
 
-Regulate output voltage through phase-shift control.
+c. Regulate output voltage through phase-shift control.
 
 Transfer power bidirectionally through control of the phase difference between the two bridges.
 
@@ -56,14 +56,14 @@ The complete converter system is modelled and simulated in MATLAB/Simulink.
 
 The study focuses on:
 
-DC-link voltage regulation.
+a. DC-link voltage regulation.
 
-DAB output-voltage regulation.
+b. DAB output-voltage regulation.
 
-Power transfer through SPS modulation.
+c. Power transfer through SPS modulation.
 
-Converter startup and steady-state operation.
+d. Converter steady-state operation.
 
-System response under varying operating conditions.
+e. System response under varying operating conditions.
 
-Integration and interaction between the PFC and DAB stages.
+f. Integration and interaction between the PFC and DAB stages.
